@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายการสินค้าภายในร้าน</title>
+    <!-- ฟอนต์ภาษาไทยสไตล์โมเดิร์นอ่านง่าย -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            border: 1px solid #f1f5f9;
+        }
+
+        .header {
+            margin-bottom: 24px;
+        }
+
+        .header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+
+        .header p {
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8fafc;
+            color: #475569;
+            font-weight: 500;
+            font-size: 0.85rem;
+            padding: 14px 16px;
+            border-bottom: 1px solid #e2e8f0;
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 16px;
+            border-bottom: 1px solid #f1f5f9;
+            vertical-align: middle;
+            font-size: 0.95rem;
+        }
+
+        tbody tr {
+            transition: background-color 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .product-img {
+            width: 64px;
+            height: 64px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            display: block;
+        }
+
+        .code-badge {
+            background-color: #f1f5f9;
+            color: #475569;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .price {
+            font-weight: 500;
+            color: #0f172a;
+        }
+
+        .stock-badge {
+            display: inline-block;
+            background-color: #ecfdf5;
+            color: #059669;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>รายการสินค้าภายในร้าน</h1>
+            <p>ข้อมูลสินค้าคงคลังและราคาต่อหน่วย</p>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>รหัสสินค้า</th>
+                        <th>รูปภาพประกอบ</th>
+                        <th>ชื่อสินค้า</th>
+                        <th class="text-right">ราคาต่อหน่วย</th>
+                        <th class="text-center">จำนวนสินค้า</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="code-badge">#1</span></td>
+                        <td>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLlGRIhFgUrl42Ooi1ocXlFbQMGi2IdtGM1BsyfeVbwJLOOpsa6iX12XA&s=10" alt="กล้วย" class="product-img">
+                        </td>
+                        <td>กล้วย</td>
+                        <td class="text-right price">฿25.00</td>
+                        <td class="text-center"><span class="stock-badge">50 ชิ้น</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="code-badge">#2</span></td>
+                        <td>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzjYgcGKfS111VrzjASpLU0b-Nz33yWzJTWL79jK47qg&s=10" ait="ส้ม" class="product-img">
+                        </td>
+                        <td>ส้ม</td>
+                        <td class="text-right price">฿25.00</td>
+                        <td class="text-center"><span class="stock-badge">50 ชิ้น</span></td>
+                         <tr>
+                        <td><span class="code-badge">#3</span></td>
+                        <td>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHmBaNDHUEHUf_DA-nl7Siqy7fPT5FwOA9t8CS1hOrmQ&s=10" alt="สัปปะรด" class="product-img">
+                        </td>
+                        <td>สัปปะรด</td>
+                        <td class="text-right price">฿25.00</td>
+                        <td class="text-center"><span class="stock-badge">50 ชิ้น</span></td>
+                    <tr>
+                        <td><span class="code-badge">#4</span></td>
+                        <td>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzgHN3E7BwWREEvamhZCnQFbyYwiuhcQYeTUp_F0A55g&s=10" alt="กีวี่" class="product-img">
+                        </td>
+                        <td>กีวี่</td>
+                        <td class="text-right price">฿25.00</td>
+                        <td class="text-center"><span class="stock-badge">50 ชิ้น</span></td>
+                    </tr>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
